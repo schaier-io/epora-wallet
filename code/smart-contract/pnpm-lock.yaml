@@ -15,14 +15,14 @@ importers:
   .:
     dependencies:
       '@meshsdk/core':
-        specifier: ^1.9.1
-        version: 1.9.1(@bufbuild/protobuf@1.10.1)(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/crypto@0.2.5)(rxjs@7.8.2)
+        specifier: ^1.9.2
+        version: 1.9.2(@bufbuild/protobuf@1.10.1)(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/crypto@0.2.5)(rxjs@7.8.2)
       '@meshsdk/core-cst':
-        specifier: ^1.9.1
-        version: 1.9.1(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/crypto@0.2.5)(rxjs@7.8.2)
+        specifier: ^1.9.2
+        version: 1.9.2(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/crypto@0.2.5)
       dotenv:
-        specifier: ^18.0.9
-        version: 18.0.9
+        specifier: ^18.0.10
+        version: 18.0.10
       ethereum-cryptography:
         specifier: 3.2.0
         version: 3.2.0
@@ -53,8 +53,8 @@ packages:
       rxjs:
         optional: true
 
-  '@cardano-sdk/core@0.47.0':
-    resolution: {integrity: sha512-UANc6oY8Emjf5ID+Qk6XKxujPfrdxu0rDNDNy+jYJGMYh/kyUrLzOK8Ge4ydblqKQwohRXmMKagFusad3yHoDg==}
+  '@cardano-sdk/core@0.47.1':
+    resolution: {integrity: sha512-72G11AWm7dKOY1h+WR/nEbvmZXHjaBq79NSO/mDktDnxhVCIMviKSsw3cC9LoddfIpAg8KRE7obtYRMq0e8WmQ==}
     engines: {node: '>=22'}
 
   '@cardano-sdk/crypto@0.4.5':
@@ -87,16 +87,20 @@ packages:
       '@dcspark/cardano-multiplatform-lib-nodejs':
         optional: true
 
-  '@cardano-sdk/dapp-connector@0.13.30':
-    resolution: {integrity: sha512-42BZ4imKWInPbUjUEJ/B4EjHyr0qL60nrcx7OposNaTIOGJtY26+J43n6A4I3Qx7WQhzYNg0tYIznhJTjiVmLg==}
+  '@cardano-sdk/dapp-connector@0.13.31':
+    resolution: {integrity: sha512-WbfZkA9Ps1MuQ3WDLjh+1KDy1ssAvXT50hyZyqwoapnv8tYHJGjEVnH1NGtAg7FrHgErjF6EeuusWnjRgi87yg==}
     engines: {node: '>=22'}
 
   '@cardano-sdk/input-selection@0.14.28':
     resolution: {integrity: sha512-pbysJUaIbbpesbv/f0XfFPKBb+bLjCmPcMfNJzpePSZBvr8bUcFpnfKtq28KthVdpe2mgL3k9ebTTcBSk7aERw==}
     engines: {node: '>=16.20.2'}
 
-  '@cardano-sdk/key-management@0.29.18':
-    resolution: {integrity: sha512-5flm1jQwLJj5dKh5WYxFgifAPcTFZ7lwLAY0Ys0WZ+25Dfp3b/4z0JH9d1OmtteIEX8O7rccQ3eEu1p1cUcl0g==}
+  '@cardano-sdk/input-selection@0.14.35':
+    resolution: {integrity: sha512-Qd+/lVUSn5wUpTZDm5CaRW3fpiFXn1hSJTfPnR03TAsjvcCvSysidDI2v+yfg7p+fqp+4FCIIW0RTiIaSNRv3g==}
+    engines: {node: '>=22'}
+
+  '@cardano-sdk/key-management@0.29.19':
+    resolution: {integrity: sha512-acuKWBWDRmgpaU4rKOo78XzFSVESblx8gL8DCUgKMs3Kfh62U3Clujh8OV5X7R/znmBMxUjkNV15XDHJz8h/RA==}
     engines: {node: '>=22'}
 
   '@cardano-sdk/util@0.17.1':
@@ -144,8 +148,8 @@ packages:
   '@foxglove/crc@0.0.3':
     resolution: {integrity: sha512-DjIZsnL3CyP/yQ/vUYA9cjrD0a/8YXejI5ZmsaOiT16cLfZcTwaCxIN01/ys4jsy+dZCQ/9DnWFn7AEFbiMDaA==}
 
-  '@harmoniclabs/bigint-utils@1.0.0':
-    resolution: {integrity: sha512-OhZMHcdtH2hHKMlxWFHf71PmKHdoi9ARpjS9mUu0/cd8VWDDjT7VQoQwC5NN/68iyO4O5Dojrvrp9tjG5BDABA==}
+  '@harmoniclabs/bigint-utils@1.0.1':
+    resolution: {integrity: sha512-5FD4fWBI15EQ5GE5HLWBAAym2NzcB4JQyXNgQEwbEQfZegS8W2dUBgB6GtFsMkX4eWiZ1kDiLH+2GJiWxofDVw==}
 
   '@harmoniclabs/biguint@1.0.0':
     resolution: {integrity: sha512-5DyCIBDL4W+7ffR1IJSbGrCG4xEYxAlFH5gCNF42qtyL5ltwZ92Ae1MyXpHM2TUPy7ocSTqlLUsOdy+SvqVVPw==}
@@ -189,32 +193,32 @@ packages:
   '@leichtgewicht/ip-codec@2.0.5':
     resolution: {integrity: sha512-Vo+PSpZG2/fmgmiNzYK9qWRh8h/CHrwD0mo1h1DzL4yzHNSfWYujGTYsWGreD000gcgmZ7K4Ys6Tx9TxtsKdDw==}
 
-  '@libp2p/interface@3.3.0':
-    resolution: {integrity: sha512-SXahM/4IgpiFKTtocbXYSTA1wEUVjktmT1yBCzBbc2Vgsu1VBCg6SvsFmXo2Hbeyev3D8EU+y3uaCKDB43C/Vg==}
+  '@libp2p/interface@3.4.0':
+    resolution: {integrity: sha512-WBBw0NyLAWZz2HYfG2bXjBB2Qa0Aa6ssrQQCLZXHaMEJTdXiEagmQDojqXpy2Y6uvn1C+c4vBJkUulrgV0nfsg==}
 
   '@meshsdk/common@1.9.0-beta.100':
     resolution: {integrity: sha512-H3ktKR9eheRKZupg7DLdUr8A9dsefJbu7Wc+I1suwrv+oAZWiJ2wCuF3bX2QQo3LyWrSkVCE7WEiKFfQmukIww==}
 
-  '@meshsdk/common@1.9.1':
-    resolution: {integrity: sha512-66l7vcY+h9w71auVaE7RLJYs87DmO+JTEmQ2xknd6F8fAcR73nMxLZunMRbygPoV9gHDBTMYfHoMBZqWt7N6EA==}
+  '@meshsdk/common@1.9.2':
+    resolution: {integrity: sha512-iQ5lpisaZbZy5GNByfsQsCfN0X9EWLm0AwQFBiCshA6nPs6BYAi9WVvMMdTydScneCLccb+ZDvYXoa9VS8MXbA==}
 
   '@meshsdk/core-cst@1.9.0-beta.100':
     resolution: {integrity: sha512-gXC7c81puzv12C3xJ6vhH/KIEc/P6ScuXsgmLlqFMpDv0SuoMg+42HgdyWi0WrccVwi8cdepsn5YhtCaYVn0nw==}
 
-  '@meshsdk/core-cst@1.9.1':
-    resolution: {integrity: sha512-1e72mtTehjV/XQWpxtnejhEXyhU1f8CWqoTaQfq2rfBydLJfFs/NDEYfBKBOx697MOWM7VPAHjLvVAENqS57EQ==}
+  '@meshsdk/core-cst@1.9.2':
+    resolution: {integrity: sha512-iCqlbVkc6oW76YzWqjKb+4vevkl7bphyi5UHjQWa/6dP9KIZO0y2PgkOhFhX1hTwAR8SgVZwxMaSAoT4mDJK9g==}
 
-  '@meshsdk/core@1.9.1':
-    resolution: {integrity: sha512-khMrEkMU71t3kn6nHM8/5rjVry055jORdln+xegP0KpVzCjWxjOe+bzyCMnQehwNT7R8OEe7wx8zYUL4qTijkA==}
+  '@meshsdk/core@1.9.2':
+    resolution: {integrity: sha512-uc0SmxZK1cU+SrwBIyhLRxXR65sJr1nBOYSKbpS7Eqy9mc35ZVWC4Esj+s5nTjFMfJY+sPLvagjqjW684BK4ow==}
 
   '@meshsdk/provider@1.9.0-beta.101':
     resolution: {integrity: sha512-xbb0pCDpeHk8WEzgZCUlwy1CLpOPSPNn3TPtuLuMNnebCO8lZhvP3NYZqX/CUnTkOjXP4dxu5Zbf7ipZ43V4RQ==}
 
-  '@meshsdk/transaction@1.9.1':
-    resolution: {integrity: sha512-FjKSoUi2xFaKJPI1ObQ13UkrCJu+iPW6THP//ZD/f5I1NciaUz3bcoQ7xWcc7El4TCcDunBPp9di6w9JitBR6Q==}
+  '@meshsdk/transaction@1.9.2':
+    resolution: {integrity: sha512-Bk79xYFIVputjM6BNaGyyB56TLVJb6DZ7R4t7+GqXecRYYasRbGAgD8dAmK7ZORUPBKjug7PoF0zXan1pkpk9g==}
 
-  '@meshsdk/wallet@1.9.1':
-    resolution: {integrity: sha512-lPovMk86Ex6t1s12CiSJFfxnTM31vXxwB7h0BOnznPgueBts2z0cgvQVtBMlhIKHTmPWW1/gkuEH/5dGMfZ3jA==}
+  '@meshsdk/wallet@1.9.2':
+    resolution: {integrity: sha512-I1qBAkE2dPDkKg86qzCGIOSwbxwCRhkC6SCKa7wc5Pb0kbFiIpmoVV7lH+SaORSXoWu7xix1DDT8+L1d8/n/vw==}
 
   '@multiformats/dns@1.0.15':
     resolution: {integrity: sha512-W0zAMABtAn+3chgFcPGvllKND7M6GblMAAFcJQTy+iMmGiyFErZYPzAh2b50Y3SFf340iFV7+ckVgZkGfUyxzA==}
@@ -258,8 +262,8 @@ packages:
   '@types/json-bigint@1.0.4':
     resolution: {integrity: sha512-ydHooXLbOmxBbubnA7Eh+RpBzuaIiQjh8WGJYQB50JFGFrdxW7JzVlyEV7fAXw0T2sqJ1ysTneJbiyNLqZRAag==}
 
-  '@types/node@26.4.1':
-    resolution: {integrity: sha512-k97ENvZWtvA6yqz5/FS6a7duDgOPEeOQOc2iKS/nY6mX6qJUKtLnWzQS+Xj6tXweyj6ZcTAK2Qecetnvi9nCLA==}
+  '@types/node@26.6.11':
+    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
 
   '@utxorpc/sdk@0.6.8':
     resolution: {integrity: sha512-Mff6q2o7R2aam85KmjtAZDKPhJesMmnGFbk2M54lPO0FwrrWRfUf6DYezqWfYcjXgKQSHDuklAcdtF0weEENRA==}
@@ -285,11 +289,11 @@ packages:
     resolution: {integrity: sha512-wvUjBtSGN7+7SjNpq/9M2Tg350UZD3q62IFZLbRAR1bSMlCo1ZaeW+BJ+D090e4hIIZLBcTDWe4Mh4jvUDajzQ==}
     engines: {node: '>= 0.4'}
 
-  axios@1.20.0:
-    resolution: {integrity: sha512-r8aOh8j9cGKpgQAqpzrUHnSIc6a59Y3Xf/cv8sy1DrHCkZHzQGEuoq1tARk6qSyDdtQGSDgpb9kFlruzPvrgwg==}
+  axios@1.22.0:
+    resolution: {integrity: sha512-lVasoE0YvI6ep7jo1dAsukB7lV6VO7uqQZv03ylIc4g7Y2Vamnl0Fim+EBPgp24gUPgqbDXRAMvynAW4KK119g==}
 
-  b4a@1.8.1:
-    resolution: {integrity: sha512-aiqre1Nr0B/6DgE2N5vwTc+2/oQZ4Wh1t4NznYY4E00y8LCt6NqdRv81so00oo27D8MVKTpUa/MwUUtBLXCoDw==}
+  b4a@1.9.0:
+    resolution: {integrity: sha512-dpfcF9fDNR6++cthXR67iyhgqWy9CBouAvIWhIntzBG6cvK/cnIPiZQjBwi/ZqjjBEDGfoNDtmB0kTjroOJ3pQ==}
     peerDependencies:
       react-native-b4a: '*'
     peerDependenciesMeta:
@@ -313,6 +317,9 @@ packages:
 
   bip39@3.1.0:
     resolution: {integrity: sha512-c9kiwdk45Do5GL0vJMe7tS95VjCii65mYAH7DfWl3uW8AVzXKQVUm64i3hzVybBDMp9r7j9iNxR85+ul8MdN/A==}
+
+  bip39@3.1.2:
+    resolution: {integrity: sha512-inxKLEH+Weos8f5rBYNKuOrpOIcNWtKnrLur9x72s4Cb8w4Mm0jJktUPkev7+1pQuivxFqkiut9+AcrwunLHxA==}
 
   blake2b-wasm@2.4.0:
     resolution: {integrity: sha512-S1kwmW2ZhZFFFOghcx73+ZajEfKBqhP82JMssxtLVMxlaPea1p9uoLiUZ5WYyHn0KddwbLc+0vh4wR0KBNoT5w==}
@@ -391,8 +398,8 @@ packages:
   dom-walk@0.1.2:
     resolution: {integrity: sha512-6QvTW9mrGeIegrFXdtQi9pk7O/nSK6lSdXW2eqUspN5LWD7UTji2Fqw5V2YLjBpHEoU9Xl/eUWNpDeZvoyOv2w==}
 
-  dotenv@18.0.9:
-    resolution: {integrity: sha512-3fVOW4cB02R066PUSwn8O4TJyz9NckQl7F81blIbaq9jKBm2tSmOKky7ZHIXzGvkVPXCSn6jkpziBPZdGFs8Tw==}
+  dotenv@18.0.10:
+    resolution: {integrity: sha512-89FAA1xchzK2mxVWdr5F/0rldwiueXs6zJM86rO66EzekR1iBdiXRthyG+m5GvkJaFH3C2LESzamTkgndmLT2A==}
     engines: {node: '>=12'}
     hasBin: true
 
@@ -514,8 +521,8 @@ packages:
   inherits@2.0.4:
     resolution: {integrity: sha512-k/vGaX4/Yla3WzyMCvTQOXYeIHvqOKtnqBduzTHpzpQZzAskKMhZ2K+EnBiSM9zGSoIFeMpXKxa4dYeZIQqewQ==}
 
-  ip-address@10.7.5:
-    resolution: {integrity: sha512-t2v0rkILYv9WXmSL7TpAaU3HXgaFYOPUcH3QHgwQ++gpJuH3bqyMy4Fvt/DJCTKwzH3Cf+bAp5W/mFL39KPLzA==}
+  ip-address@10.7.7:
+    resolution: {integrity: sha512-He15rAs4jip5AEAz7XM9L+S6Y8LBMIDj6YewbYuJfmDnOCKWb+3TLOGnHFBTAIW7wpm5ohtZ+Xyo5PEaG+O2vQ==}
     engines: {node: '>= 12'}
 
   is-arguments@1.2.0:
@@ -604,11 +611,11 @@ packages:
   multiformats@13.4.2:
     resolution: {integrity: sha512-eh6eHCrRi1+POZ3dA+Dq1C6jhP1GNtr9CRINMb67OKzqW9I5DUuZM/3jLPlzhgpGeiNUlEGEbkCYChXMCc/8DQ==}
 
-  multiformats@14.0.5:
-    resolution: {integrity: sha512-vbIm83F2yZ1pWJGS0yl0ysracIvv56LtbrIyiIQHoLdYDJOMoLfVFsXhh9DUH4SFdkdkFhucyWniihsNzVEjkQ==}
+  multiformats@14.0.8:
+    resolution: {integrity: sha512-zIqvA0fi/y9lFJhC0IysGlXKMBB3CDDi2Ppp8NWiR85dwRhyl54rVK8ZtjfeNz/f1tdq+aZSFIF5aRGpDjZ6Bw==}
 
-  nan@2.28.0:
-    resolution: {integrity: sha512-fTsDz99OTq2sVePhGdp4qQhggZFtKr64ZNVyVajRKtMOkJxYekplBh577PiJB12v/D3s2E5cGtOI45LWp6rnLQ==}
+  nan@2.30.0:
+    resolution: {integrity: sha512-P5mokDkSvCGBz6mZDD/2l+w9QoICRXdCyZ9ONGmTePr40oihJg3Kpn0YU3twKd6PJnwSlLBWNQeOT6yWEV2c4A==}
 
   nanoassert@2.0.0:
     resolution: {integrity: sha512-7vO7n28+aYO4J+8w96AzhmU8G+Y/xpPDJz/se19ICsqj/momRbb9mh9ZUtkoJ5X3nTnPdhEJyc0qnM6yAsHBaA==}
@@ -631,12 +638,12 @@ packages:
     resolution: {integrity: sha512-l2NNj07e9afPnhAhvgVrCD/oy2Ai1yfLpuo3EpiO1jFTsB4sFz6oIfAfSZyQzVpkZQ9xS8ZS5g1jCBgq4Hwo0g==}
     engines: {node: '>=12.19'}
 
-  p-queue@9.3.3:
-    resolution: {integrity: sha512-NXAOdnEe5FsZJfT4oK84lE1Y5cFFdWlRuOo5tww8DyNMxyRXwn39fIkUtNLKppcPC+UYU/bXujNCUGDv01y7CA==}
+  p-queue@9.3.5:
+    resolution: {integrity: sha512-Lki/zhXFVmDhesBUn/yHRLW9Bte7mE7xoFHzTR8sIomV7a2z+LxYAPkGvdfidNiu4fKSfjtawixxSHcZci5QcQ==}
     engines: {node: '>=20'}
 
-  p-timeout@7.0.1:
-    resolution: {integrity: sha512-AxTM2wDGORHGEkPCt8yqxOTMgpfbEHqF51f/5fJCmwFC3C/zNcGT63SymH2ttOAaiIws2zVg4+izQCjrakcwHg==}
+  p-timeout@7.0.2:
+    resolution: {integrity: sha512-prbX4Z3YszrFNgH+MW5Zoeq3baXrMtP/MQnFeET90UB/GtGcGDQ5Usg9OCy6ETjTTntOw1SL2z9fMPUppN3Guw==}
     engines: {node: '>=20'}
 
   pbkdf2@3.1.7:
@@ -656,10 +663,6 @@ packages:
 
   progress-events@1.1.0:
     resolution: {integrity: sha512-82DVc5tI36neVB3IjdXR11ztwGuoBc98em9ijzubeZKxI47OlV2Znq6mlPqE5xPDzO2Uw98GHiQSjj2favBCRQ==}
-
-  proxy-from-env@2.1.0:
-    resolution: {integrity: sha512-cJ+oHTW1VAEa8cJslgmUZrc+sjRKgAKl3Zyse6+PV38hZe/V6Z14TbCuXcan9F9ghlz4QrFr2c92TNF82UkYHA==}
-    engines: {node: '>=10'}
 
   readable-stream@1.1.14:
     resolution: {integrity: sha512-+MeVjFf4L44XUkhM1eYbD8fyEsxcV81pqMSR5gblfcLCHfZvbrqy4/qYHE+/R5HoBUT11WV5O08Cr1n3YXkWVQ==}
@@ -691,8 +694,9 @@ packages:
   scalus@0.14.2:
     resolution: {integrity: sha512-dobDMIUDUVhtxoX3ceGlaykKQGkph4HOE9hjkLsmwVgYf24fIik6YrZzVFrZSNCTvI2WN7hjEknehIrEJo1CMQ==}
 
-  scalus@0.17.0:
-    resolution: {integrity: sha512-74mD4wL1vw4GVh2ECemQhoB3q5Smwj5S8W7OG1j7OWuLkwJ0Mvz4LFhZPA9rZjpNvanZoKiDqc3S/qGD65uRYg==}
+  scalus@1.5.0:
+    resolution: {integrity: sha512-pL2nHSpRXp95jCs8vRiWrYdjgEdF+NmQAHmQ6bC2Tus/odLa59oZx1OBTGEqndZl53i0CK9XYvjKdUfxZVkwiQ==}
+    engines: {node: '>=18'}
 
   serialize-error@8.1.0:
     resolution: {integrity: sha512-3NnuWfM6vBYoy5gZFvHiYsVbafvI9vZv/+jlIigFn4oP4zjNPK3LhcY0xSCgeb1a5L8jO71Mit9LlNoi2UfDDQ==}
@@ -727,8 +731,8 @@ packages:
   ts-log@2.2.7:
     resolution: {integrity: sha512-320x5Ggei84AxzlXp91QkIGSw5wgaLT6GeAH0KsqDmRZdVWW2OiSeVvElVoatk3f7nicwXlElXsoFkARiGE2yg==}
 
-  tslib@2.8.1:
-    resolution: {integrity: sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==}
+  tslib@2.9.1:
+    resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
 
   type-fest@0.20.2:
     resolution: {integrity: sha512-Ne+eE4r0/iWnpAxD852z3A+N0Bt5RN//NjJwRd2VFHEmrywxf5vsZlh4R6lixl6B+wz/8d+maTSAkN1FIkI3LQ==}
@@ -756,8 +760,8 @@ packages:
   uint8arrays@6.1.1:
     resolution: {integrity: sha512-iz7JN0XCSZYA111lhFG2Ui9EhFvTNekqSRHw3lvMHq+dzwWy1OQftxFQREEh4rffU0oSoXdQHsk2TiHKVm4fsA==}
 
-  undici-types@8.3.0:
-    resolution: {integrity: sha512-j375ScV60dom+YkPFIfTLcOiPxkN/buHz5GobjLhixFuANaNs3C9l4GmrWqejgXWJ7BbJcFYpTEUkS1Ge8bpZQ==}
+  undici-types@8.9.0:
+    resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
 
   undici@6.29.1:
     resolution: {integrity: sha512-EvRlUt/QqAEvXdQeRMYUfwOQsfzpDztykrG2owGEE/rBOBoYv9uF39ZzsNDh4lTFHhTr2XOZjKkYgueD12ZmGA==}
@@ -784,8 +788,8 @@ packages:
   whatwg-url@5.0.0:
     resolution: {integrity: sha512-saE57nupxk6v3HY35+jzBwYa0rKSy0XR8JSxZPwgLr7ys0IBzhGviA1/TUGJLmSVqs8pb9AnvICXEuOHLprYTw==}
 
-  which-typed-array@1.1.22:
-    resolution: {integrity: sha512-fvO4ExWMFsqyhG3AiPAObMuY1lxaqgYcxbc49CNdWDDECOJNgQyvsOWVwbZc+qf3rzRtxojBK+CMEv0Ld5CYpw==}
+  which-typed-array@1.1.24:
+    resolution: {integrity: sha512-wk4Mf4pR5mRP7eYuuTBCIQ9d0ud2Fv2jRLQpfgnRjbOxAFHmjKFValgTpitVKzJJS8ajnYQV2Du1SZ8j6b/EUQ==}
     engines: {node: '>= 0.4'}
 
   ws@7.5.13:
@@ -836,12 +840,12 @@ snapshots:
       '@biglup/is-cid': 1.0.3
       '@cardano-ogmios/client': 6.9.0
       '@cardano-ogmios/schema': 6.9.0
-      '@cardano-sdk/crypto': 0.4.5
-      '@cardano-sdk/util': 0.17.1
+      '@cardano-sdk/crypto': 0.4.7
+      '@cardano-sdk/util': 0.17.2
       '@foxglove/crc': 0.0.3
       '@scure/base': 1.2.6
       fraction.js: 4.0.1
-      ip-address: 10.7.5
+      ip-address: 10.7.7
       lodash: 4.18.1
       ts-custom-error: 3.3.1
       ts-log: 2.2.7
@@ -857,7 +861,7 @@ snapshots:
       - react-native-b4a
       - utf-8-validate
 
-  '@cardano-sdk/core@0.47.0':
+  '@cardano-sdk/core@0.47.1':
     dependencies:
       '@biglup/is-cid': 1.0.3
       '@cardano-sdk/crypto': 0.4.7
@@ -865,7 +869,7 @@ snapshots:
       '@foxglove/crc': 0.0.3
       '@scure/base': 1.2.6
       fraction.js: 4.0.1
-      ip-address: 10.7.5
+      ip-address: 10.7.7
       lodash: 4.18.1
       ts-custom-error: 3.3.1
       ts-log: 2.2.7
@@ -878,7 +882,7 @@ snapshots:
 
   '@cardano-sdk/crypto@0.4.5':
     dependencies:
-      '@cardano-sdk/util': 0.17.1
+      '@cardano-sdk/util': 0.17.2
       blake2b: 2.1.4
       i: 0.3.7
       libsodium-wrappers-sumo: 0.7.10
@@ -902,9 +906,9 @@ snapshots:
     transitivePeerDependencies:
       - react-native-b4a
 
-  '@cardano-sdk/dapp-connector@0.13.30':
+  '@cardano-sdk/dapp-connector@0.13.31':
     dependencies:
-      '@cardano-sdk/core': 0.47.0
+      '@cardano-sdk/core': 0.47.1
       '@cardano-sdk/crypto': 0.4.7
       '@cardano-sdk/util': 0.17.2
       ts-custom-error: 3.3.1
@@ -919,8 +923,8 @@ snapshots:
   '@cardano-sdk/input-selection@0.14.28(rxjs@7.8.2)':
     dependencies:
       '@cardano-sdk/core': 0.46.12(rxjs@7.8.2)
-      '@cardano-sdk/key-management': 0.29.18
-      '@cardano-sdk/util': 0.17.1
+      '@cardano-sdk/key-management': 0.29.19
+      '@cardano-sdk/util': 0.17.2
       bignumber.js: 9.3.1
       lodash: 4.18.1
       ts-custom-error: 3.3.1
@@ -934,14 +938,28 @@ snapshots:
       - rxjs
       - utf-8-validate
 
-  '@cardano-sdk/key-management@0.29.18':
+  '@cardano-sdk/input-selection@0.14.35':
     dependencies:
-      '@cardano-sdk/core': 0.47.0
+      '@cardano-sdk/core': 0.47.1
+      '@cardano-sdk/key-management': 0.29.19
+      '@cardano-sdk/util': 0.17.2
+      bignumber.js: 9.3.1
+      lodash: 4.18.1
+      ts-custom-error: 3.3.1
+    transitivePeerDependencies:
+      - '@dcspark/cardano-multiplatform-lib-asmjs'
+      - '@dcspark/cardano-multiplatform-lib-browser'
+      - '@dcspark/cardano-multiplatform-lib-nodejs'
+      - react-native-b4a
+
+  '@cardano-sdk/key-management@0.29.19':
+    dependencies:
+      '@cardano-sdk/core': 0.47.1
       '@cardano-sdk/crypto': 0.4.7
-      '@cardano-sdk/dapp-connector': 0.13.30
+      '@cardano-sdk/dapp-connector': 0.13.31
       '@cardano-sdk/util': 0.17.2
       '@emurgo/cardano-message-signing-nodejs': 1.1.0
-      bip39: 3.1.0
+      bip39: 3.1.2
       chacha: 2.1.0
       get-random-values: 2.1.0
       lodash: 4.18.1
@@ -1003,7 +1021,7 @@ snapshots:
 
   '@foxglove/crc@0.0.3': {}
 
-  '@harmoniclabs/bigint-utils@1.0.0':
+  '@harmoniclabs/bigint-utils@1.0.1':
     dependencies:
       '@harmoniclabs/uint8array-utils': 1.0.4
 
@@ -1044,7 +1062,7 @@ snapshots:
 
   '@harmoniclabs/uplc@1.4.1(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/cbor@1.6.0)(@harmoniclabs/crypto@0.2.5)(@harmoniclabs/pair@1.0.0)(@harmoniclabs/plutus-data@1.2.6(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/cbor@1.6.0))':
     dependencies:
-      '@harmoniclabs/bigint-utils': 1.0.0
+      '@harmoniclabs/bigint-utils': 1.0.1
       '@harmoniclabs/bytestring': 1.0.0
       '@harmoniclabs/cbor': 1.6.0
       '@harmoniclabs/crypto': 0.2.5
@@ -1054,12 +1072,12 @@ snapshots:
 
   '@leichtgewicht/ip-codec@2.0.5': {}
 
-  '@libp2p/interface@3.3.0':
+  '@libp2p/interface@3.4.0':
     dependencies:
       '@multiformats/dns': 1.0.15
       '@multiformats/multiaddr': 13.0.3
       main-event: 1.0.5
-      multiformats: 14.0.5
+      multiformats: 14.0.8
       progress-events: 1.1.0
       uint8arraylist: 3.0.2
 
@@ -1072,7 +1090,7 @@ snapshots:
     transitivePeerDependencies:
       - react-native-b4a
 
-  '@meshsdk/common@1.9.1':
+  '@meshsdk/common@1.9.2':
     dependencies:
       bech32: 2.0.0
       bip39: 3.1.0
@@ -1111,43 +1129,39 @@ snapshots:
       - rxjs
       - utf-8-validate
 
-  '@meshsdk/core-cst@1.9.1(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/crypto@0.2.5)(rxjs@7.8.2)':
+  '@meshsdk/core-cst@1.9.2(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/crypto@0.2.5)':
     dependencies:
-      '@cardano-sdk/core': 0.46.12(rxjs@7.8.2)
-      '@cardano-sdk/crypto': 0.4.5
-      '@cardano-sdk/input-selection': 0.14.28(rxjs@7.8.2)
-      '@cardano-sdk/util': 0.17.1
+      '@cardano-sdk/core': 0.47.1
+      '@cardano-sdk/crypto': 0.4.7
+      '@cardano-sdk/input-selection': 0.14.35
+      '@cardano-sdk/util': 0.17.2
       '@harmoniclabs/cbor': 1.6.0
       '@harmoniclabs/pair': 1.0.0
       '@harmoniclabs/plutus-data': 1.2.6(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/cbor@1.6.0)
       '@harmoniclabs/uplc': 1.4.1(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/cbor@1.6.0)(@harmoniclabs/crypto@0.2.5)(@harmoniclabs/pair@1.0.0)(@harmoniclabs/plutus-data@1.2.6(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/cbor@1.6.0))
-      '@meshsdk/common': 1.9.1
+      '@meshsdk/common': 1.9.2
       '@types/base32-encoding': 1.0.2
       base32-encoding: 1.0.0
       bech32: 2.0.0
       blakejs: 1.2.1
       bn.js: 5.2.5
       hash.js: 1.1.7
+      scalus: 1.5.0
     transitivePeerDependencies:
       - '@dcspark/cardano-multiplatform-lib-asmjs'
       - '@dcspark/cardano-multiplatform-lib-browser'
       - '@dcspark/cardano-multiplatform-lib-nodejs'
       - '@harmoniclabs/bytestring'
       - '@harmoniclabs/crypto'
-      - bufferutil
-      - encoding
       - react-native-b4a
-      - rxjs
-      - utf-8-validate
 
-  '@meshsdk/core@1.9.1(@bufbuild/protobuf@1.10.1)(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/crypto@0.2.5)(rxjs@7.8.2)':
+  '@meshsdk/core@1.9.2(@bufbuild/protobuf@1.10.1)(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/crypto@0.2.5)(rxjs@7.8.2)':
     dependencies:
-      '@meshsdk/common': 1.9.1
-      '@meshsdk/core-cst': 1.9.1(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/crypto@0.2.5)(rxjs@7.8.2)
+      '@meshsdk/common': 1.9.2
+      '@meshsdk/core-cst': 1.9.2(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/crypto@0.2.5)
       '@meshsdk/provider': 1.9.0-beta.101(@bufbuild/protobuf@1.10.1)(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/crypto@0.2.5)(rxjs@7.8.2)
-      '@meshsdk/transaction': 1.9.1(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/crypto@0.2.5)(rxjs@7.8.2)
-      '@meshsdk/wallet': 1.9.1(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/crypto@0.2.5)(rxjs@7.8.2)
-      scalus: 0.17.0
+      '@meshsdk/transaction': 1.9.2(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/crypto@0.2.5)
+      '@meshsdk/wallet': 1.9.2(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/crypto@0.2.5)
     transitivePeerDependencies:
       - '@bufbuild/protobuf'
       - '@dcspark/cardano-multiplatform-lib-asmjs'
@@ -1169,7 +1183,7 @@ snapshots:
       '@meshsdk/core-cst': 1.9.0-beta.100(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/crypto@0.2.5)(rxjs@7.8.2)
       '@utxorpc/sdk': 0.6.8(@bufbuild/protobuf@1.10.1)
       '@utxorpc/spec': 0.16.0
-      axios: 1.20.0
+      axios: 1.22.0
       cbor: 10.0.12
     transitivePeerDependencies:
       - '@bufbuild/protobuf'
@@ -1186,13 +1200,13 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@meshsdk/transaction@1.9.1(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/crypto@0.2.5)(rxjs@7.8.2)':
+  '@meshsdk/transaction@1.9.2(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/crypto@0.2.5)':
     dependencies:
-      '@cardano-sdk/core': 0.46.12(rxjs@7.8.2)
-      '@cardano-sdk/input-selection': 0.14.28(rxjs@7.8.2)
-      '@cardano-sdk/util': 0.17.1
-      '@meshsdk/common': 1.9.1
-      '@meshsdk/core-cst': 1.9.1(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/crypto@0.2.5)(rxjs@7.8.2)
+      '@cardano-sdk/core': 0.47.1
+      '@cardano-sdk/util': 0.17.2
+      '@meshsdk/common': 1.9.2
+      '@meshsdk/core-cst': 1.9.2(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/crypto@0.2.5)
+      bech32: 2.0.0
       json-bigint: 1.0.0
     transitivePeerDependencies:
       - '@dcspark/cardano-multiplatform-lib-asmjs'
@@ -1200,17 +1214,13 @@ snapshots:
       - '@dcspark/cardano-multiplatform-lib-nodejs'
       - '@harmoniclabs/bytestring'
       - '@harmoniclabs/crypto'
-      - bufferutil
-      - encoding
       - react-native-b4a
-      - rxjs
-      - utf-8-validate
 
-  '@meshsdk/wallet@1.9.1(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/crypto@0.2.5)(rxjs@7.8.2)':
+  '@meshsdk/wallet@1.9.2(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/crypto@0.2.5)':
     dependencies:
-      '@meshsdk/common': 1.9.1
-      '@meshsdk/core-cst': 1.9.1(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/crypto@0.2.5)(rxjs@7.8.2)
-      '@meshsdk/transaction': 1.9.1(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/crypto@0.2.5)(rxjs@7.8.2)
+      '@meshsdk/common': 1.9.2
+      '@meshsdk/core-cst': 1.9.2(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/crypto@0.2.5)
+      '@meshsdk/transaction': 1.9.2(@harmoniclabs/bytestring@1.0.0)(@harmoniclabs/crypto@0.2.5)
       '@simplewebauthn/browser': 13.3.0
     transitivePeerDependencies:
       - '@dcspark/cardano-multiplatform-lib-asmjs'
@@ -1218,18 +1228,14 @@ snapshots:
       - '@dcspark/cardano-multiplatform-lib-nodejs'
       - '@harmoniclabs/bytestring'
       - '@harmoniclabs/crypto'
-      - bufferutil
-      - encoding
       - react-native-b4a
-      - rxjs
-      - utf-8-validate
 
   '@multiformats/dns@1.0.15':
     dependencies:
       '@dnsquery/dns-packet': 6.1.1
-      '@libp2p/interface': 3.3.0
+      '@libp2p/interface': 3.4.0
       hashlru: 2.3.0
-      p-queue: 9.3.3
+      p-queue: 9.3.5
       progress-events: 1.1.0
       uint8arrays: 6.1.1
 
@@ -1250,7 +1256,7 @@ snapshots:
   '@multiformats/multiaddr@13.0.3':
     dependencies:
       '@chainsafe/is-ip': 2.1.0
-      multiformats: 14.0.5
+      multiformats: 14.0.8
       uint8-varint: 3.0.0
       uint8arrays: 6.1.1
 
@@ -1279,13 +1285,13 @@ snapshots:
 
   '@types/base32-encoding@1.0.2':
     dependencies:
-      '@types/node': 26.4.1
+      '@types/node': 26.6.11
 
   '@types/json-bigint@1.0.4': {}
 
-  '@types/node@26.4.1':
+  '@types/node@26.6.11':
     dependencies:
-      undici-types: 8.3.0
+      undici-types: 8.9.0
 
   '@utxorpc/sdk@0.6.8(@bufbuild/protobuf@1.10.1)':
     dependencies:
@@ -1318,17 +1324,16 @@ snapshots:
     dependencies:
       possible-typed-array-names: 1.1.0
 
-  axios@1.20.0:
+  axios@1.22.0:
     dependencies:
       follow-redirects: 1.16.2
       form-data: 4.0.6
       https-proxy-agent: 5.0.1
-      proxy-from-env: 2.1.0
     transitivePeerDependencies:
       - debug
       - supports-color
 
-  b4a@1.8.1: {}
+  b4a@1.9.0: {}
 
   base32-encoding@1.0.0: {}
 
@@ -1347,9 +1352,13 @@ snapshots:
     dependencies:
       '@noble/hashes': 1.8.0
 
+  bip39@3.1.2:
+    dependencies:
+      '@noble/hashes': 1.8.0
+
   blake2b-wasm@2.4.0:
     dependencies:
-      b4a: 1.8.1
+      b4a: 1.9.0
       nanoassert: 2.0.0
     transitivePeerDependencies:
       - react-native-b4a
@@ -1395,7 +1404,7 @@ snapshots:
     dependencies:
       bindings: 1.5.0
       inherits: 2.0.4
-      nan: 2.28.0
+      nan: 2.30.0
     optional: true
 
   chacha@2.1.0:
@@ -1454,7 +1463,7 @@ snapshots:
 
   dom-walk@0.1.2: {}
 
-  dotenv@18.0.9: {}
+  dotenv@18.0.10: {}
 
   dunder-proto@1.0.1:
     dependencies:
@@ -1584,7 +1593,7 @@ snapshots:
 
   inherits@2.0.4: {}
 
-  ip-address@10.7.5: {}
+  ip-address@10.7.7: {}
 
   is-arguments@1.2.0:
     dependencies:
@@ -1610,7 +1619,7 @@ snapshots:
 
   is-typed-array@1.1.15:
     dependencies:
-      which-typed-array: 1.1.22
+      which-typed-array: 1.1.24
 
   isarray@0.0.1: {}
 
@@ -1668,9 +1677,9 @@ snapshots:
 
   multiformats@13.4.2: {}
 
-  multiformats@14.0.5: {}
+  multiformats@14.0.8: {}
 
-  nan@2.28.0:
+  nan@2.30.0:
     optional: true
 
   nanoassert@2.0.0: {}
@@ -1683,12 +1692,12 @@ snapshots:
 
   nofilter@3.1.0: {}
 
-  p-queue@9.3.3:
+  p-queue@9.3.5:
     dependencies:
       eventemitter3: 5.0.4
-      p-timeout: 7.0.1
+      p-timeout: 7.0.2
 
-  p-timeout@7.0.1: {}
+  p-timeout@7.0.2: {}
 
   pbkdf2@3.1.7:
     dependencies:
@@ -1706,8 +1715,6 @@ snapshots:
   process@0.11.10: {}
 
   progress-events@1.1.0: {}
-
-  proxy-from-env@2.1.0: {}
 
   readable-stream@1.1.14:
     dependencies:
@@ -1735,7 +1742,7 @@ snapshots:
 
   rxjs@7.8.2:
     dependencies:
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   safe-buffer@5.1.2: {}
 
@@ -1749,7 +1756,7 @@ snapshots:
 
   scalus@0.14.2: {}
 
-  scalus@0.17.0: {}
+  scalus@1.5.0: {}
 
   serialize-error@8.1.0:
     dependencies:
@@ -1788,7 +1795,7 @@ snapshots:
 
   ts-log@2.2.7: {}
 
-  tslib@2.8.1: {}
+  tslib@2.9.1: {}
 
   type-fest@0.20.2: {}
 
@@ -1822,9 +1829,9 @@ snapshots:
 
   uint8arrays@6.1.1:
     dependencies:
-      multiformats: 14.0.5
+      multiformats: 14.0.8
 
-  undici-types@8.3.0: {}
+  undici-types@8.9.0: {}
 
   undici@6.29.1: {}
 
@@ -1838,7 +1845,7 @@ snapshots:
       is-arguments: 1.2.0
       is-generator-function: 1.1.2
       is-typed-array: 1.1.15
-      which-typed-array: 1.1.22
+      which-typed-array: 1.1.24
 
   web-encoding@1.1.5:
     dependencies:
@@ -1855,7 +1862,7 @@ snapshots:
       tr46: 0.0.3
       webidl-conversions: 3.0.1
 
-  which-typed-array@1.1.22:
+  which-typed-array@1.1.24:
     dependencies:
       available-typed-arrays: 1.0.7
       call-bind: 1.0.9
